@@ -1,3 +1,4 @@
+## Orden para integración de nuevo proyecto
 * **git init** Crear repositorio nuevo
 * **git add -A** Agregar archivos nuevos al stage
 * **git config --global user.name "ocervantes"** Asignar usuario al repositorio
@@ -6,3 +7,9 @@
 	* **:q** Salir de la revisión
 * **git add -A** Agregar archivos nuevos al stage
 * **git s** Verificar archivos añadidos al stage
+* **git c "comentario"** Hace un commit
+
+## Notas
+> El comando **git s** es un alias de **git status -sb**
+
+> **git c** es un alías de **git commit -am "comentario"**
