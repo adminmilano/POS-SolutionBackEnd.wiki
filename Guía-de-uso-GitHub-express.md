@@ -8,8 +8,11 @@
 * **git add -A** Agregar archivos nuevos al stage
 * **git s** Verificar archivos añadidos al stage
 * **git c "comentario"** Hace un commit
+* **git lg** muestra los commits realizados
 
 ## Notas
 > El comando **git s** es un alias de **git status -sb**
 
 > **git c** es un alías de **git commit -am "comentario"**
+
+> **git lg** muestras los últimos commits realizados
