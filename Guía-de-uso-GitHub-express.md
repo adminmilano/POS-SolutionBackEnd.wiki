@@ -1,0 +1,8 @@
+* **git init** Crear repositorio nuevo
+* **git add -A** Agregar archivos nuevos al stage
+* **git config --global user.name "ocervantes"** Asignar usuario al repositorio
+* **git config --global user.email "omar.cervantes.milano@outlook.com"** Asignar correo del usuario
+* **git config --global -e** / Carga y muestra los archivos de configuraciones globales
+	* **:q** Salir de la revisión
+* **git add -A** Agregar archivos nuevos al stage
+* **git s** Verificar archivos añadidos al stage
