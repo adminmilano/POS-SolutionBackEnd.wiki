@@ -9,6 +9,7 @@
 * **git s** Verificar archivos añadidos al stage
 * **git c "comentario"** Hace un commit
 * **git lg** muestra los commits realizados
+* **git remote add origin https://github.com/adminmilano/POS-SolutionBackEnd.git** conectarse al repositorio en GitHub
 
 ## Notas
 > El comando **git s** es un alias de **git status -sb**
