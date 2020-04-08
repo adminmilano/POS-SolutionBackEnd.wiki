@@ -11,6 +11,7 @@ El **componente de login**, utiliza los 3 desde antes de iniciar sesión.
 1. Expanda el nodo Propiedades comunes y pulse Proyecto de inicio.
 1. Seleccione la opción Proyectos de inicio múltiples y establezca las acciones en iniciar.
 1. Se debe de dar un orden de inicio a los proyectos por la dependencia que tienen entre ellos. En la siguiente imagen se muestra el orden correcto y aprobado.
+![Orden de ejecución de Proyectos](https://cgi.melody-milano.com.mx/github/OrdenEjecucionProyectos.PNG)
 
 
 
