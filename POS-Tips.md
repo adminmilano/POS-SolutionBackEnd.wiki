@@ -12,6 +12,7 @@ Esto es muy importante por que aunque tengas las cajas con un número configurad
 
 ## Link Server de cajas en el servidor
 Ya que se tienen las cajas en configuradas en el servidor, también se deben de configurar en el servidor los linked server a dichas cajas.
+
 ![](https://cgi.melody-milano.com.mx/github/LinkedServer.PNG)
 
 
