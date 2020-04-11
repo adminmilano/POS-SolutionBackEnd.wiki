@@ -11,8 +11,9 @@ Ya que se tienen las cajas en configuradas en el servidor, también se deben de 
 
 ![](https://cgi.melody-milano.com.mx/github/LinkedServer.PNG)
 
-
 ### Cambiar número de caja en en base de datos
+> Información de la tienda pos.cnfConfiguracionSucursalLocalCnf  
+> Información de la caja pos.cnfConfiguracionCajaLocalCnf  
 > UPDATE pos.cnfConfiguracionCajaLocalCnf set codigoCaja = 2  
 > UPDATE pos.trxTransaccionesCab SET codigoCaja = 2  
 > UPDATE  pos.venControlCajareg SET codigoCaja = 2  
