@@ -17,4 +17,6 @@ Ya que se tienen las cajas en configuradas en el servidor, también se deben de 
 
 
 ### Cambiar número de caja en en base de datos
-> update pos.cnfConfiguracionCajaLocalCnf set codigoCaja = 2
+> UPDATE pos.cnfConfiguracionCajaLocalCnf set codigoCaja = 2
+> UPDATE pos.trxTransaccionesCab SET codigoCaja = 2
+> UPDATE  pos.venControlCajareg SET codigoCaja = 2  
